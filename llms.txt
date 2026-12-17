@@ -1,0 +1,19 @@
+# invite-code-tenant-onboarding
+
+> A typed Python example for invite-code gated B2B community onboarding.
+
+## What this repository proves
+
+User outcome: A focused tenant decision and account lifecycle example.
+Use case: gated onboarding
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `Authorization`
+
+Infrai capabilities used: auth.user.create, auth.session.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_onboarding_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
